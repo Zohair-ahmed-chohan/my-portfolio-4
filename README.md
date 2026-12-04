@@ -3,3 +3,7 @@ Jump Gmae
 Gamne concept : 2D side scroling  sndless jumping game plaea go jump on enimies 
 playes controols : pres "space" to jump feating gravity ground consol add jum audio bacnground music 
 Game flow : includes starte screen with the title standing player sprit and pren apace to run  count score 
+
+add screen with height width 
+add pygame
+add background sky 
