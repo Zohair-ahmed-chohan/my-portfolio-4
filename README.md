@@ -7,3 +7,10 @@ Game flow : includes starte screen with the title standing player sprit and pren
 add screen with height width 
 add pygame
 add background sky 
+
+Add main player 
+add gound furface land 
+add enemy snail 
+add snail movement 
+add pos,rect in player anime 
+add title (MY game )
