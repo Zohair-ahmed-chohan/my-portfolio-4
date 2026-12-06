@@ -14,3 +14,8 @@ add enemy snail
 add snail movement 
 add pos,rect in player anime 
 add title (MY game )
+
+add player collioson 
+add snail colliosion 
+update text_ surface i to score_surf add rect 
+cheks mouse postion 
