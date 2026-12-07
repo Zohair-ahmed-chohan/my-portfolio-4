@@ -19,3 +19,8 @@ add player collioson
 add snail colliosion 
 update text_ surface i to score_surf add rect 
 cheks mouse postion 
+
+update colors 
+creating keybord button space to player jump 
+add player gravity 
+put 0 gravity on playe and playe go down 
